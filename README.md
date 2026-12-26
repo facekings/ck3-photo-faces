@@ -18,7 +18,7 @@ The head of the game itself is changed, not just painted over: the expressions o
 
 ## Install
 1. [**Get PhotoFacesSetup.exe**](../../releases/download/app-0.3/PhotoFacesSetup.exe) and open it.
-2. The window looks at your PC and recommends the version that fits. Press **Next**, check the terms and press **Install**. It fetches everything it needs by itself.
+2. The window looks at your PC and recommends the version that fits. Choose the ready-made faces you want, press **Next**, check the terms and press **Install**. It fetches everything it needs by itself.
 3. Press **Open Photo Faces** at the end. From then on, use the icon on your desktop.
 
 ![The setup window](docs/setup_en.png)
@@ -27,7 +27,7 @@ The head of the game itself is changed, not just painted over: the expressions o
 |---|---|---|
 | Needs | any PC | NVIDIA with 6 GB of memory or more |
 | Free space | 14 GB | 20 GB |
-| One face from 4 photos (Ryzen 5600, RTX 4070) | 4 min 15 s | 3 min 45 s |
+| One face from 4 photos (Ryzen 5600, RTX 4070) | about 4 min 20 s | about 3 min 50 s |
 
 Both make practically the same face. Open the setup file again to change the version later.
 
@@ -37,8 +37,8 @@ Both make practically the same face. Open the setup file again to change the ver
 - To uninstall, delete the program folder (usually `C:\PhotoFaces`), the desktop icon and `Documents\Paradox Interactive\Crusader Kings III\mod\photo_faces.mod`. The faces you made are in that folder too: export them as ZIP in the app first if you want to keep them.
 
 ## How to use
-1. Open **Photo Faces** and drop in 3 or more photos of the same person.
-2. Enter a name and press **Create face**. It takes 4 to 5 minutes.
+1. Open **Photo Faces** and drop in photos of the same person. One works, 3 to 5 look closer.
+2. Enter a name and press **Create face**. It takes about 4 minutes.
 3. Press **Copy DNA**.
 4. Turn on Photo Faces in your CK3 playset and paste the DNA on the appearance screen of the Ruler Designer. Match the sex first.
 
@@ -47,8 +47,7 @@ Photos where the face is large and sharp work best. Mix front and slightly turne
 ## Presets
 ![All preset faces](presets/faces.jpg)
 
-1. Download the ZIP of anyone you like from the [release](../../releases/tag/presets) (about 10 MB each, original photos not included).
-2. Add it with **Import ZIP** in the app. It then works like any other face, including hair and sliders.
+20 historical people and politicians, 46 celebrities. Setup fetches all of them or only the ones you tick. To add somebody later, download the ZIP from the [release](../../releases/tag/presets) and add it with **Import ZIP** in the app (about 10 MB each, original photos not included). They work like any other face, including hair and sliders.
 
 Photo sources and licences are in the [credits](presets/CREDITS.md).
 
@@ -60,7 +59,7 @@ Photo sources and licences are in the [credits](presets/CREDITS.md).
 ## Rights and care
 - This is a personal fan project. It is not connected to or approved by Paradox Interactive or any person shown in the presets.
 - **The presets show real people.** If you are one of them, or hold the rights, tell me in an [issue](../../issues) and I will take the preset down. Do not use them to impersonate, insult or sexualise anybody.
-- The presets were made from freely licensed photos. Sources and licences are in [CREDITS](presets/CREDITS.md). A preset made from CC BY-SA photos has to be shared under the same terms (CC BY-SA).
+- The presets were made from freely licensed or public domain photos and paintings. Sources and licences are in [CREDITS](presets/CREDITS.md). A preset made from CC BY-SA photos has to be shared under the same terms (CC BY-SA).
 - The mod contains changed CK3 files and values from game meshes. Those rights belong to Paradox Interactive.
 - The InsightFace models the app uses are for **non-commercial research only**. They are fetched from their original source during setup. GNM is Apache 2.0 (Google).
 - **Please do not change or republish the program without permission,** by hand or with AI tools. Downloading and using it is fine. The terms are in [LICENSE](LICENSE.md), the note for AI assistants in [AGENTS](AGENTS.md).

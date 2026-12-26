@@ -1,8 +1,105 @@
 # Photo credits · 사진 출처
 
-The photos themselves are not included. They are freely licensed photos, most of them from Wikimedia Commons; each line gives title, author and licence.
+The photos themselves are not included. They are freely licensed or public domain pictures, most of them from Wikimedia Commons; each line gives title, author and licence.
 
-사진 자체는 들어 있지 않아요. 대부분 위키미디어 공용의 자유 라이선스 사진이고, 제목, 저작자, 라이선스 순서로 적었어요.
+사진 자체는 들어 있지 않습니다. 대부분 위키미디어 공용의 자유 라이선스 또는 퍼블릭 도메인 사진이며, 제목, 저작자, 라이선스 순서로 적었습니다.
+
+### Genghis Khan · 칭기즈 칸
+- Genghis Khan（Ming dynasty）.jpg · 未知 （存活时间：未知） · Public domain
+
+### Henry VIII · 헨리 8세
+- Enrique VIII de Inglaterra, por Hans Holbein el Joven.jpg · Hans Holbein the Younger · Public domain
+- Hans Holbein, the Younger, Around 1497-1543 - Portrait of Henry VIII of England - Google Art ProjectFXD.jpg · Hans Holbein the Younger · Public domain
+
+### Elizabeth I · 엘리자베스 1세
+- George Gower (attributed to) Portrait of Elizabeth I at bust length.jpg · Attributed to George Gower · Public domain
+- Elizabeth I Darnley portrait crop.jpg · Unknown author · Public domain
+
+### Napoleon · 나폴레옹
+- Napoleon I of France by Andrea Appiani.jpg · Andrea Appiani · Public domain
+- Jacques-Louis David - The Emperor Napoleon in His Study at the Tuileries - Google Art Project.jpg · Jacques-Louis David · Public domain
+- Bonaparte premier Consul Gérard Chantilly.jpg · François Gérard · Public domain
+
+### Wilhelm II · 빌헬름 2세
+- Kaiser Wilhelm II of Germany - 1902.jpg · Studio of Thomas Heinrich Voigt · Public domain
+- Bundesarchiv Bild 183-R95251, Kaiser Wilhelm II..jpg · Unknown · CC BY-SA 3.0 de
+- Kaiser Wilhelm II (48960201963).jpg · Richard Bong · Public domain
+
+### Nicholas II · 니콜라이 2세
+- Nicholas II, Russian Emperor.jpg · Unknown author · Public domain
+- Nicholas II by Boissonnas & Eggler c1909.jpg · Boissonnas & Eggler, photographer, active 1902-1923, St. · Public domain
+
+### Winston Churchill · 윈스턴 처칠
+- Winston Churchill C3519635.jpg · Central Office of Information · Public domain
+- Winston Churchill LCCN2006687122.jpg · J. Russell and Sons · Public domain
+- Winston Churchill cph.3a49758 (cropped).jpg · J. Russell and Sons · Public domain
+- Winston Churchill 1945 (2x3 cropped).jpg · Central Office of Information · Public domain
+
+### Joseph Stalin · 이오시프 스탈린
+- Estalinismo.jpg · Wolfman5678 · CC0
+- A rare official portrait of Joseph Stalin, before 1953.jpg · Unknown author · CC0
+- 19380610-greeting card from joseph stalin to the ambassador of the united states of america joseph e davies.png · Unknown author · Public domain
+
+### Albert Einstein · 알베르트 아인슈타인
+- Albert Einstein Head.jpg · Photograph by Orren Jack Turner, Princeton, N.J. Modified wi · Public domain
+- Albert Einstein in later years.jpg · John D. Schiff · Public domain
+- Albert Einstein (Nobel).png · Possibly Herman Mishkin · Public domain
+
+### Yoon Suk Yeol · 윤석열
+- South Korea President Yoon Suk Yeol portrait (crop).jpg · 대한민국 대통령실 · CC BY 3.0
+- Yoon Suk-yeol 20220922.jpg · 内閣官房内閣広報室 · CC BY 4.0
+- Yoon Suk-yeol 2022.jpg · Office of the President of the United States · Public domain
+
+### Moon Jae-in · 문재인
+- President Moon Jae In.jpg · Government of the Republic of Korea · KOGL Type 1
+- Moon Jae-in, Official portrait in 2017 (Infobox Election).png · Unknown author · KOGL Type 1
+- Moon Jae-in, September 2019.jpg · The White House from Washington, DC · Public domain
+
+### Park Geun-hye · 박근혜
+- Park Geun-hye presidential portrait 2 (cropped).png · https://www.archives.go.kr/next/viewMain.do 대한민국 국가기록원 · KOGL Type 1
+- Park Geun Hye speech.png · Secretary of Defense · Public domain
+- Park Geun-hye presidential portrait 2.png · https://www.archives.go.kr/next/viewMain.do 대한민국 국가기록원 · KOGL Type 1
+
+### Donald Trump · 도널드 트럼프
+- Donald Trump official portrait (cropped).jpg · Shealeah Craighead · Public domain
+- President-Donald-Trump-Official-Presidential-Portrait.png · Daniel Torok · Public domain
+- Donald Trump official portrait (3x4a).jpg · Shealeah Craighead · Public domain
+
+### Joe Biden · 조 바이든
+- Joe Biden presidential portrait (cropped).jpg · Adam Schultz · Public domain
+- Joe Biden Official portrait 2021 2.png · V11012 · CC BY-SA 4.0
+- Joe Biden (48554137807) (cropped).jpg · Gage Skidmore from Peoria, AZ, United States of America · CC BY-SA 2.0
+
+### Barack Obama · 버락 오바마
+- Obama Portrait 2006.jpg · Ari Levinson (Autumnfire), minor cleanup edit by Chicago god · CC BY-SA 3.0
+- Official portrait of Barack Obama (1).jpg · Pete Souza · CC BY 3.0
+- Official portrait of Barack Obama-2.jpg · Pete Souza · CC BY 3.0
+
+### Vladimir Putin · 블라디미르 푸틴
+- Vladimir Putin 17-11-2021 (cropped).jpg · The Presidential Press and Information Office · CC BY 4.0
+- Vladimir Putin (2020-02-20).jpg · TASS News Agency · CC BY 4.0
+- Vladimir Putin (2018-03-01) 03 (cropped).jpg · Пресс-служба Президента России · CC BY 4.0
+
+### Xi Jinping · 시진핑
+- Xi Jinping in July 2024.jpg · Press Service of the President of the Republic of Azerbaijan · CC BY 4.0
+- Xi Jinping in 2016.jpg · Prime Minister's Office, Government of India · GODL-India
+- Xi Jinping (2024) (cropped).jpg · The White House · Public domain
+- Xi Jinping portrait 2019.jpg · Press Service of the President of the Russian Federation / R · CC BY 4.0
+
+### Angela Merkel · 앙겔라 메르켈
+- Angela Merkel. Tallinn Digital Summit.jpg · EU2017EE Estonian Presidency · CC BY 2.0
+- Angela Merkel Portrait.png · FNDE · CC BY-SA 4.0
+- Angela Merkel CDU Parteitag 2014 by Olaf Kosinsky-5.jpg · Olaf Kosinsky · CC BY-SA 3.0 de
+
+### Emmanuel Macron · 에마뉘엘 마크롱
+- Emmanuel Macron portrait (cropped).jpg · Nebojša Tejić · Public domain
+- Emmanuel Macron March 2024 (4).jpg · Belgian Presidency of the Council of the EU 2024 from Belgiu · CC BY 2.0
+- Emmanuel Macron May 2024.jpg · Presidencia de la República del Ecuador · CC0
+
+### Volodymyr Zelenskyy · 볼로디미르 젤렌스키
+- Візит Зеленського до інституцій ЄС і НАТО у Брюсселі, 2019, 16 (cropped).jpg · president.gov.ua · CC BY 4.0
+- Volodymyr Zelensky Official portrait (cropped).jpg · http://www.president.gov.ua/ · CC BY 4.0
+- Volodymyr Zelenskyy in 2022.jpg · President of Ukraine from Україна · Public domain
 
 ### Gal Gadot · 갤 가돗
 - Gal Gadot by Gage Skidmore.jpg · Gage Skidmore · CC BY-SA 3.0
