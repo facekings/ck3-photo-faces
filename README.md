@@ -17,20 +17,28 @@ The head of the game itself is changed, not just painted over: the expressions o
 ![Ages 25, 45, 65 and 85](docs/ages.jpg)
 
 ## Install
-1. **[Get PhotoFacesSetup.exe](../../releases/download/app-0.2/PhotoFacesSetup.exe)** and open it.
-2. Press **Next → Install** in the window. It fetches everything it needs by itself, Python and the AI models included.
+1. [**Get PhotoFacesSetup.exe**](../../releases/download/app-0.3/PhotoFacesSetup.exe) and open it.
+2. The window looks at your PC and recommends the version that fits. Press **Next**, check the terms and press **Install**. It fetches everything it needs by itself.
 3. Press **Open Photo Faces** at the end. From then on, use the icon on your desktop.
 
 ![The setup window](docs/setup_en.png)
 
-- You need 64-bit Windows, CK3 1.20 and 14 GB of free space. Any graphics card that runs CK3 will do.
+| | CPU version | Graphics card version |
+|---|---|---|
+| Needs | any PC | NVIDIA with 6 GB of memory or more |
+| Free space | 14 GB | 20 GB |
+| One face from 4 photos (Ryzen 5600, RTX 4070) | 4 min 15 s | 3 min 45 s |
+
+Both make practically the same face. Open the setup file again to change the version later.
+
+- You need 64-bit Windows and CK3 1.20.
 - Windows may show a blue "Windows protected your PC" screen, because this is a personal project without a paid signature. If you got the file from this page, choose **More info → Run anyway**. Its SHA-256 is given in the release.
 - If it stops or the connection breaks, open it again and it goes on from there.
 - To uninstall, delete the program folder (usually `C:\PhotoFaces`), the desktop icon and `Documents\Paradox Interactive\Crusader Kings III\mod\photo_faces.mod`. The faces you made are in that folder too: export them as ZIP in the app first if you want to keep them.
 
 ## How to use
 1. Open **Photo Faces** and drop in 3 or more photos of the same person.
-2. Enter a name and press **Create face**. It takes about 5 minutes.
+2. Enter a name and press **Create face**. It takes 4 to 5 minutes.
 3. Press **Copy DNA**.
 4. Turn on Photo Faces in your CK3 playset and paste the DNA on the appearance screen of the Ruler Designer. Match the sex first.
 
