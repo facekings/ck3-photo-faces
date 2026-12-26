@@ -42,7 +42,7 @@ Both make practically the same face. Open the setup file again to change the ver
 3. Press **Copy DNA**.
 4. Turn on Photo Faces in your CK3 playset and paste the DNA on the appearance screen of the Ruler Designer. Match the sex first.
 
-Photos where the face is large and sharp work best. Mix front and slightly turned views, and include photos without glasses.
+Photos where the face is large and sharp work best. Mix front and slightly turned views, and include photos without glasses. Black and white photos work too: one colour photo is enough for the real colours, otherwise they are a guess.
 
 ## Presets
 ![All preset faces](presets/faces.jpg)
