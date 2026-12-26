@@ -17,9 +17,16 @@ The head of the game itself is changed, not just painted over: the expressions o
 ![Ages 25, 45, 65 and 85](docs/ages.jpg)
 
 ## Install
-**An easier installer is on its way.** It will appear in the [releases](../../releases).
+1. **[Get PhotoFacesSetup.exe](../../releases/download/app-0.2/PhotoFacesSetup.exe)** and open it.
+2. Press **Next → Install** in the window. It fetches everything it needs by itself, Python and the AI models included.
+3. Press **Open Photo Faces** at the end. From then on, use the icon on your desktop.
 
-You need 64-bit Windows, an NVIDIA graphics card, CK3 1.20 and 22 GB of free space.
+![The setup window](docs/setup_en.png)
+
+- You need 64-bit Windows, CK3 1.20 and 14 GB of free space. Any graphics card that runs CK3 will do.
+- Windows may show a blue "Windows protected your PC" screen, because this is a personal project without a paid signature. If you got the file from this page, choose **More info → Run anyway**. Its SHA-256 is given in the release.
+- If it stops or the connection breaks, open it again and it goes on from there.
+- To uninstall, delete the program folder (usually `C:\PhotoFaces`), the desktop icon and `Documents\Paradox Interactive\Crusader Kings III\mod\photo_faces.mod`. The faces you made are in that folder too: export them as ZIP in the app first if you want to keep them.
 
 ## How to use
 1. Open **Photo Faces** and drop in 3 or more photos of the same person.

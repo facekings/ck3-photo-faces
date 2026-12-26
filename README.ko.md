@@ -17,9 +17,16 @@
 ![나이](docs/ages.jpg)
 
 ## 설치
-**더 쉬운 설치판을 준비하고 있어요.** 준비되면 [릴리스](../../releases)에 올라와요.
+1. **[PhotoFacesSetup.exe 받기](../../releases/download/app-0.2/PhotoFacesSetup.exe)** 를 눌러 받아서 열어요.
+2. 창에서 **다음 → 설치** 를 눌러요. 파이썬, AI 모델까지 필요한 건 그 안에서 알아서 받아요.
+3. 끝나면 **Photo Faces 열기** 를 눌러요. 다음부터는 바탕화면 아이콘으로 열면 돼요.
 
-필요한 것: 64비트 Windows, NVIDIA 그래픽카드, CK3 1.20, 여유 공간 22GB
+![설치 창](docs/setup_ko.png)
+
+- 필요한 것: 64비트 Windows, CK3 1.20, 여유 공간 14GB. 그래픽카드는 CK3 가 돌아가는 거면 뭐든 괜찮아요
+- 파란 창에 "Windows의 PC 보호"가 뜰 수 있어요. 개인이 만들어서 유료 서명이 없는 프로그램이라 그래요. 이 페이지에서 받은 파일이 맞다면 **추가 정보 → 실행** 을 누르면 돼요. 파일의 SHA-256 값은 릴리스에 적혀 있어요.
+- 중간에 꺼지거나 인터넷이 끊겨도, 다시 열면 이어서 받아요.
+- 지울 때는 설치 폴더(보통 `C:\PhotoFaces`)와 바탕화면 아이콘, `문서\Paradox Interactive\Crusader Kings III\mod\photo_faces.mod` 를 지워요. 만든 얼굴도 그 폴더에 있으니, 남기고 싶으면 먼저 앱에서 ZIP 으로 내보내세요.
 
 ## 쓰는 법
 1. **Photo Faces** 를 열고 같은 사람의 사진을 3장 이상 넣어요.
