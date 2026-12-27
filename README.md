@@ -27,7 +27,7 @@ The head of the game itself is changed, not just painted over: the expressions o
 |---|---|---|
 | Needs | any PC | NVIDIA with 6 GB of memory or more |
 | Free space | 14 GB | 20 GB |
-| One face from 4 photos (Ryzen 5600, RTX 4070) | about 3 min 55 s | about 3 min 30 s |
+| One face from 4 photos (Ryzen 5600, RTX 4070) | about 4 min 10 s | about 3 min 50 s |
 
 Both make practically the same face. Open the setup file again to change the version later.
 
