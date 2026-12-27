@@ -31,7 +31,7 @@ The head of the game itself is changed, not just painted over: the expressions o
 
 Both make practically the same face. Open the setup file again to change the version later.
 
-- You need 64-bit Windows and CK3 1.20.
+- You need 64-bit Windows and CK3 1.21 (1.20 works too).
 - Windows may show a blue "Windows protected your PC" screen, because this is a personal project without a paid signature. If you got the file from this page, choose **More info → Run anyway**. Its SHA-256 is given in the release.
 - If it stops or the connection breaks, open it again and it goes on from there.
 - To uninstall, delete the program folder (usually `C:\PhotoFaces`), the desktop icon and `Documents\Paradox Interactive\Crusader Kings III\mod\photo_faces.mod`. The faces you made are in that folder too: export them as ZIP in the app first if you want to keep them.
